@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "smartquiz-musafirone",
+  "main": "./dist/_worker.js/index.js",
+  "compatibility_date": "2026-08-24",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist"
+  },
+  "vars": {
+    "APP_NAME": "SmartQuiz MusafirONE",
+    "DEVELOPER": "@wargaminiofficial"
+  }
+}

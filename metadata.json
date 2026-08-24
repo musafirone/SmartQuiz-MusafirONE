@@ -1,0 +1,6 @@
+{
+  "name": "SmartQuiz MusafirONE",
+  "description": "Platform kuis interaktif bertenaga AI Gemini dengan pemilihan jenjang (SD, SMP, SMA), mata pelajaran, topik materi, dan evaluasi jawaban real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
